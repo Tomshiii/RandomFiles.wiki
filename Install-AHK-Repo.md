@@ -47,10 +47,6 @@ If they're different;
 - Similarly to KSA above, pull them up next to each other and check for any additions/removals
 - As this is a smaller file either copy over your old entries or follow similar steps to those listed above
 
-### ◈ `settings.ini` (`My Documents Folder\tomshi\settings.ini`)
-- While you can follow similar steps to above, I don't really recommend doing so, just take the few seconds to open up the settings GUI (using <kbd>Win</kbd> + <kbd>F1</kbd> once you rerun your script) and adjust your settings.
-    - Including correctly setting your `Premiere` & `After Effects` versions in the `Editors` menu. While I have code to set the version numbers automatically, the correct `Year` version still needs to be manually set for this code to work correctly.
-
 ### ◈ `Premiere_RightClick.ahk` (`..\lib\Classes\Editors\Premiere_RightClick.ahk`)
 I personally have an additional hotkey to move the playhead at any time that I have set to one of my side mouse buttons. In the past you have asked me to disable this. You can do so by;
 - Opening the file `..\lib\Classes\Editors\Premiere_RightClick.ahk`
@@ -61,6 +57,10 @@ If you instead wish to use this instead of disabling it, as you already have the
 ```ahk
 XButton2::rbuttonPrem().movePlayhead(false)
 ```
+
+### ◈ `settings.ini` (`My Documents Folder\tomshi\settings.ini`)
+- While you can follow similar steps to above, I don't really recommend doing so, just take the few seconds to open up the settings GUI (using <kbd>Win</kbd> + <kbd>F1</kbd> once you rerun your script) and adjust your settings.
+    - Including correctly setting your `Premiere` & `After Effects` versions in the `Editors` menu. While I have code to set the version numbers automatically, the correct `Year` version still needs to be manually set for this code to work correctly.
 ***
 
 ### Final Steps
