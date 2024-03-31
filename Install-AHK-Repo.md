@@ -59,7 +59,7 @@ XButton2::rbuttonPrem().movePlayhead(false)
 ```
 
 ### ◈ `settings.ini` (`My Documents Folder\tomshi\settings.ini`)
-- While you can follow similar steps to above, I don't really recommend doing so, just take the few seconds to open up the settings GUI (using <kbd>Win</kbd> + <kbd>F1</kbd> once you rerun your script) and adjust your settings.
+- While you can follow similar steps to above, I don't really recommend doing so, just take the few seconds to open up the settings GUI (using <kbd>Win</kbd> + <kbd>F1</kbd> once you rerun your script) and adjust your settings. I only included it in the backup process earlier so you can reference your previous settings without needing to remember them.
     - Including correctly setting your `Premiere` & `After Effects` versions in the `Editors` menu. While I have code to set the version numbers automatically, the correct `Year` version still needs to be manually set for this code to work correctly.
 ***
 
