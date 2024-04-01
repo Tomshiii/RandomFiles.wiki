@@ -19,7 +19,8 @@ Backup the following files somewhere;
 - Run the installation process
     - You do _**not**_ need to reinstall the `PremiereRemote` addon that appears at the end of the installation process. That is already done (unless you've wiped your pc or something)
 - Open VSCode
-- If there are any folders open in the workspace (on the left) remove them by right clicking on the top most item in the dropdown tree and selecting `Remove Folder from Workspace`  
+- If there are any folders open in the workspace (on the left) remove them by right clicking on the top most item in the dropdown tree and selecting `Remove Folder from Workspace`
+
 ![something like this](https://github.com/Tomshiii/RandomFiles/assets/53557479/0e94c305-9391-4efa-b8d7-180dc2b08e9e)
 
 - Drag the new ahk installation into VSCode (the `Tomshi AHK` folder) to allow for more easily following the below instructions
@@ -28,10 +29,10 @@ Backup the following files somewhere;
 As your setup contains a few changes, you need to do a couple of things to get it back to working properly;
 
 ### ◈ `Keyboard Shortcuts.ini` (`..\Support Files\KSA\Keyboard Shortcuts.ini`)
+- Pull up the backed up version of `Keyboard Shortcuts.ini` and the new version in VSCode side by side. (by simply dragging them next to each other)
 > [!Tip]
 > You can rename the old file so it doesn't get too confusing having two of the same filename open in vscode. Maybe something simple like `ksa_backup.ini` will make it stand out more
 
-- Pull up the backed up version of `Keyboard Shortcuts.ini` and the new version in VSCode side by side. (by simply dragging them next to each other)
 - Check to see if anything has been changed/added (chances are if the amount of lines on the left is the same on both should be fine)
 
 If they're the same;
@@ -46,6 +47,9 @@ If they're different;
 ### ◈ `options.ini` (`..\Support Files\Streamdeck Files\options.ini`)
 - Similarly to KSA above, pull them up next to each other and check for any additions/removals
 - As this is a smaller file either copy over your old entries or follow similar steps to those listed above
+
+### ◈ `ptf.ahk` (`..\lib\Classes\ptf.ahk`)
+- Find the line `static MainScriptName := "My Scripts"` and change `"My Scripts"` to `"alex_prem"`
 
 ### ◈ `Premiere_RightClick.ahk` (`..\lib\Classes\Editors\Premiere_RightClick.ahk`)
 I personally have an additional hotkey to move the playhead at any time that I have set to one of my side mouse buttons. In the past you have asked me to disable this. You can do so by;
