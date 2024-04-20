@@ -48,9 +48,6 @@ If they're different;
 - Similarly to KSA above, pull them up next to each other and check for any additions/removals
 - As this is a smaller file either copy over your old entries or follow similar steps to those listed above
 
-### ◈ `ptf.ahk` (`..\lib\Classes\ptf.ahk`)
-- Find the line `static MainScriptName := "My Scripts"` and change `"My Scripts"` to `"alex_prem"`
-
 ### ◈ `Premiere_RightClick.ahk` (`..\lib\Classes\Editors\Premiere_RightClick.ahk`)
 I personally have an additional hotkey to move the playhead at any time that I have set to one of my side mouse buttons. In the past you have asked me to disable this. You can do so by;
 - Opening the file `..\lib\Classes\Editors\Premiere_RightClick.ahk`
